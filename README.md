@@ -97,9 +97,9 @@ Contributed to the frontend development of a live production website during my i
 - Focused on improving Web Design fundamentals and Frontend.
 
 **Tech Stack:** HTML | CSS | Javascript
-🌐 [Visit Live Website]([https://qiro-tech.vercel.app/])
 
-🔗 
+🌐 [Visit Live Website](https://qiro-tech.vercel.app/)
+ 
 
 <!-- NEW: Research publication -->
 ## 📚 Research Publication
