@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Shridhar Bagayatkar
+<h1 align ="center"># 👋 Hi, I'm Shridhar Bagayatkar </h1>
 
 <h3 align="center">Java Developer | Full Stack Developer | UI/UX Enthusiast</h3>
 
