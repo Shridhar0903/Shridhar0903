@@ -92,13 +92,14 @@ Contributed to the frontend development of a live production website during my i
 
 🌐 [Visit Live Website](https://www.classicsurfacecoating.com/)
 
-### 4. RCNN Object Detection
-- Worked on the RCNN algorithm for object detection.
-- Focused on improving real-time image processing efficiency.
+### 4. Qiro Tech Website
+- Developed website for Qiro tech dyring my Internship .
+- Focused on improving Web Design fundamentals and Frontend.
 
-**Tech Stack:** Python | Django | Machine Learning
+**Tech Stack:** HTML | CSS | Javascript
+🌐 [Visit Live Website]([https://qiro-tech.vercel.app/])
 
-🔗 [Explore My GitHub Repositories](https://github.com/Shridhar0903?tab=repositories)
+🔗 
 
 <!-- NEW: Research publication -->
 ## 📚 Research Publication
