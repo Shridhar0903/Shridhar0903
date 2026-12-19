@@ -82,8 +82,6 @@ Contributed to the frontend development of a live production website during my i
 
 **Tech Stack:** Python | Streamlit | Machine Learning | Gemini API
 
-🔗 [View Repository](https://github.com/Shridhar0903?tab=repositories)
-
 📄 [Read Published Research Paper](https://ijsrst.com/home/article/view/IJSRST26133174)
 
 ### 3. Classic Surface Coating Solutions
